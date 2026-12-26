@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="web_takeover_waiting">Mika가 기다리고 있어요: %1$s</string>
+    <string name="web_takeover_waiting">Miku가 기다리고 있어요: %1$s</string>
     <string name="web_reason_security">보안 확인</string>
     <string name="kept_notif_title">웹페이지가 백그라운드에서 실행 중</string>
     <string name="kept_row_detail">%1$s · %2$s 후 닫힘</string>
@@ -15,7 +15,7 @@
     <string name="kept_reason_crashed">페이지가 비정상 종료됐어요</string>
     <string name="kept_reason_user">직접 닫았어요</string>
     <string name="kept_reason_replaced">다른 페이지가 유지됐어요</string>
-    <string name="kept_reason_app_exit">Mika가 종료됐어요</string>
+    <string name="kept_reason_app_exit">Miku가 종료됐어요</string>
     <string name="kept_capsule">백그라운드 페이지 실행 중</string>
     <string name="kept_card_title">백그라운드 페이지</string>
     <string name="kept_card_left">%1$s 남음</string>

@@ -5,8 +5,8 @@
     <string name="metrics_act">الإجراءات</string>
     <string name="metrics_other">أخرى (انتظار، إعادة المحاولة)</string>
     <string name="metrics_title">إحصاءات التشغيل</string>
-    <string name="metrics_empty">لا توجد إحصاءات تشغيل بعد. اطلب من Mika تنفيذ مهمة وستُسجّل هنا.</string>
-    <string name="metrics_note">يُحتسب فقط آخر %1$d عملية تشغيل على هذا الهاتف. يبدأ احتساب الوقت عندما تبدأ Mika العمل؛ وتُسجّل أول استجابة عندما ترى ما تفعله للمرة الأولى.</string>
+    <string name="metrics_empty">لا توجد إحصاءات تشغيل بعد. اطلب من Miku تنفيذ مهمة وستُسجّل هنا.</string>
+    <string name="metrics_note">يُحتسب فقط آخر %1$d عملية تشغيل على هذا الهاتف. يبدأ احتساب الوقت عندما تبدأ Miku العمل؛ وتُسجّل أول استجابة عندما ترى ما تفعله للمرة الأولى.</string>
     <string name="metrics_copy">نسخ JSON</string>
     <string name="metrics_share">مشاركة JSON</string>
     <string name="metrics_last_10">آخر 10</string>

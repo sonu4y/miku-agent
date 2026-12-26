@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="web_takeover_waiting">Mika is waiting for you: %1$s</string>
+    <string name="web_takeover_waiting">Miku is waiting for you: %1$s</string>
     <string name="web_reason_security">Security check</string>
     <!-- 任务结束后留在后台运行的那一页 -->
     <string name="kept_notif_title">Web page running in the background</string>
@@ -16,7 +16,7 @@
     <string name="kept_reason_crashed">the page crashed</string>
     <string name="kept_reason_user">you closed it</string>
     <string name="kept_reason_replaced">another page was kept</string>
-    <string name="kept_reason_app_exit">Mika quit</string>
+    <string name="kept_reason_app_exit">Miku quit</string>
     <string name="kept_capsule">Background page running</string>
     <string name="kept_card_title">Background page</string>
     <string name="kept_card_left">%1$s left</string>
